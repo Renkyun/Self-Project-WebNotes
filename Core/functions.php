@@ -2,7 +2,9 @@
 
 function dd($key)
 {
+  echo '<pre>';
   var_dump($key);
+  echo '</pre>';
   die();
 }
 
