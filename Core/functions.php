@@ -12,5 +12,5 @@ function view($path, $attributes = [])
 {
   extract($attributes);
 
-  return BASE_PATH . 'Http/views/' . $path;
+  return require BASE_PATH . 'Http/views/' . $path;
 }

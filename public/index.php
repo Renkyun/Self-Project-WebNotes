@@ -7,11 +7,12 @@ require BASE_PATH . 'config.php';
 require BASE_PATH . 'routes.php';
 
 $config = require BASE_PATH . 'config.php';
+$dsn = 'mysql: ' . http_build_query($config['database'], '', ';');
 
-$pdo = new PDO($config . );
+
+$pdo = new PDO($dsn, $config['username'], $config['password']);
 
 $db = $pdo->query('SELECT * FROM notes where id = 1')->fetch(PDO::FETCH_ASSOC);
-dd($db);
 
 $uri = parse_url($_SERVER['REQUEST_URI'])['path'];
 
