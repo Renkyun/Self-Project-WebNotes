@@ -14,7 +14,7 @@ if ($_SERVER["REQUEST_METHOD"] == 'POST') {
   $stmt = $pdo->prepare("INSERT INTO notes (body, user_id) values (:body, :user_id)");
   $stmt->execute([
     'body' => $body,
-    'user_id' => 8
+    'user_id' => 1
   ]);
   redirect('/');
 }

@@ -4,5 +4,6 @@ $routes = [
   '/' => 'frontpage.php',
   '/create' => 'createnotes.php',
   '/view' => 'viewnotes.php',
-  '/delete' => 'deletenotes.php'
+  '/delete' => 'deletenotes.php',
+  '/note' => 'viewnote.php'
 ];
