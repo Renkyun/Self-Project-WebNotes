@@ -18,8 +18,11 @@ require BASE_PATH . 'Http/partials/nav.php';
             <dd class="mt-1 text-sm/6 text-gray-400 sm:col-span-2 sm:mt-0">
               <?php foreach ($notes as $note): ?>
                 <div class="flex items-center gap-2">
-                  <input class="delete-checkbox hidden" type="checkbox" id="<?= $note['id'] ?>" name="deleteId[]" value="<?= $note['id'] ?>">
-                  <a href="/note?id=<?= $note['id'] ?>">
+                  <input
+                    type="checkbox"
+                    class="delete-checkbox hidden h-5 w-5 rounded-full text-red-600 focus:ring-red-500"
+                    name="deleteId[]"
+                    value="<?= $note['id'] ?>"> <a href="/note?id=<?= $note['id'] ?>">
                     <p class="mt-1 text-sm/6 text-gray-400 hover:text-blue-600 line-clamp-2">
                       <?= htmlspecialchars($note['body']) ?></p>
                   </a>
@@ -42,7 +45,7 @@ require BASE_PATH . 'Http/partials/nav.php';
     </div>
   </main>
 </div>
-
+<script src="/js/viewnotes.js"></script>
 </body>
 
 </html>

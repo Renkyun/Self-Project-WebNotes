@@ -1,8 +1,9 @@
-console.log('app.js loaded');
+//VIEWNOTES.VIEW.PHP
 const deleteButton = document.getElementById('delete-button');
 const cancelButton = document.getElementById('cancel-button');
 const deleteSelectedButton = document.getElementById('delete-selected-button');
 const checkBoxes = document.querySelectorAll('.delete-checkbox');
+
 
 deleteButton.addEventListener('click', ()=> {
   deleteButton.classList.add('hidden');
