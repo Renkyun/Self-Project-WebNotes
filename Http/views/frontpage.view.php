@@ -29,7 +29,6 @@ require BASE_PATH . 'Http/partials/nav.php';
             </div>
             <a href="/create" class="text-sm/6 font-semibold text-white hover:bg-gray-700 hover:scale-105 transition-transform duration-300">Create Note</a>
             <a href="/view" class="text-sm/6 font-semibold text-white hover:bg-gray-700 hover:scale-105 transition-transform duration-300">View Notes</a>
-            <a href="/delete" class="text-sm/6 font-semibold text-white hover:bg-gray-700 hover:scale-105 transition-transform duration-300">Delete Notes</a>
           </el-popover-group>
           <div class="flex lg:flex lg:flex-1 lg:justify-end">
 

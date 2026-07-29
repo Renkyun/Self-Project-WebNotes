@@ -22,6 +22,7 @@ require BASE_PATH . 'Http/partials/nav.php';
               <?= $note['body'] ?>
             </p>
 
+            <a href="/view" class="">Delete</a>
 
 
           </dd>
