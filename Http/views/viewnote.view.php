@@ -17,13 +17,14 @@ require BASE_PATH . 'Http/partials/nav.php';
         <div class="px-4 py-6 sm:grid sm:grid-cols-3 sm:gap-4 sm:px-0">
           <dd class="mt-1 text-sm/6 text-gray-400 sm:col-span-2 sm:mt-0">
 
-
-            <p class="mt-1 text-sm/6 text-gray-400">
-              <?= $note['body'] ?>
-            </p>
-
-            <a href="/view" class="">Delete</a>
-
+            <form action="/delete" method="POST">
+              <input type="hidden" name="deleteId[]" value="<?= $note['id'] ?>">
+              <p class="mt-1 text-sm/6 text-gray-400">
+                <?= $note['body'] ?>
+              </p>
+              <br>
+              <button type="submit" class="hover:text-red-400">Delete</button>
+            </form>
 
           </dd>
         </div>
