@@ -1,4 +1,4 @@
 <?php
 
 
-require view('frontpage.view.php', []);
+view('frontpage.view.php', []);

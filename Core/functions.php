@@ -12,7 +12,7 @@ function view($path, $attributes = [])
 {
   extract($attributes);
 
-  return require BASE_PATH . 'Http/views/' . $path;
+  require BASE_PATH . 'Http/views/' . $path;
 }
 
 function redirect($path)
